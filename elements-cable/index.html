@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elements 1.0.4-cable (no oficial)</title>
+<style>
+body{font:17px/1.5 system-ui,sans-serif;background:#12151a;color:#f2f4f8;max-width:42rem;margin:0 auto;padding:1.2rem}
+a{color:#7cc7ff}.ojo{border-left:4px solid #ffb84d;padding:.2rem 1rem;background:#1d2229}
+.b{display:block;background:#f2f4f8;color:#12151a;padding:1rem;border-radius:12px;text-align:center;font-weight:700;margin:1rem 0;text-decoration:none}
+li{margin:.4rem 0}code{overflow-wrap:anywhere;font-size:.85em}
+</style>
+</head>
+<body>
+<h1>Elements 1.0.4-cable</h1>
+<p>Versión modificada de <a href="https://github.com/benwager/fm1-elements">Elements 1.0.4</a>, de Ben Wager, para el sinte M-VAVE FM-1.
+Permite que la app <a href="../">Compañero FM-1</a> guarde y cambie escenas por el cable USB, sin Bluetooth.</p>
+<div class="ojo">
+<p><strong>No es oficial y nunca se probó en un FM-1 real.</strong> Solo pasó pruebas en un emulador. Instalar un firmware puede fallar:
+lo hacés bajo tu propia responsabilidad y sin garantía.</p>
+<p>No la instales antes de un show. Si algo anda mal, no molestes al autor de Elements: el cambio no es suyo.</p>
+</div>
+
+<h2>1. Antes de instalar</h2>
+<ol>
+<li>Usá solo un <strong>M-VAVE FM-1</strong>. No sirve para otros equipos.</li>
+<li>Guardá tus loops: con la app, como escenas por Bluetooth, y después <strong>Copias → Sacar copia a un archivo</strong>.</li>
+<li>Bajá también el <a href="https://github.com/benwager/fm1-elements/releases/download/v1.0.4/elements-1.0.4.fwsc">Elements 1.0.4 oficial</a>, para poder volver.</li>
+</ol>
+
+<h2>2. Instalar, desde una computadora</h2>
+<a class="b" href="elements-1.0.4-cable.fwsc" download>Bajar elements-1.0.4-cable.fwsc</a>
+<ol>
+<li>Conectá el FM-1 directo a la computadora con un cable USB de datos. Cerrá los programas de música.</li>
+<li>Con Chrome o Edge, abrí el <a href="https://benwager.github.io/fm1-elements/#install">instalador de Elements</a>.</li>
+<li>En <strong>Another firmware file</strong> elegí el archivo que bajaste. Tiene que decir <code>identity FM-1_972010004</code>.</li>
+<li>Tocá <strong>Install this file</strong>. No desenchufes ni apagues nada hasta que termine.</li>
+<li>Al prender, abajo a la derecha aparece <strong>1.0.4-cable</strong>. Se ve un momento: si no llegás, filmalo.</li>
+</ol>
+
+<h2>3. Volver al original</h2>
+<ol>
+<li>Los mismos pasos, con el archivo oficial.</li>
+<li>Si no arranca: apagalo, mantené apretado <strong>OCT−</strong> y prendelo. Dice «USB RESCUE». Desde ahí se instala igual.</li>
+<li>Si la instalación se cortó a la mitad: pestaña <strong>Rescue</strong> del instalador.</li>
+</ol>
+
+<h2>Código y licencia</h2>
+<p>GPL-3.0-only, © 2026 Ben Wager y colaboradores de Elements. Modificado el 30/12/2026.
+<a href="elements-1.0.4-cable-fuente.zip">Código fuente completo</a>, con el cambio, la forma de compilarlo y las licencias.</p>
+<p>Control del archivo (SHA-256):<br><code>69c19946ac433d1da91fd9115a48bc209ed9e4f29ee06ea9387c7ce5a5ee60c4</code></p>
+</body>
+</html>
