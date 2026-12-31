@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12151a">
+<title>Compañero FM-1</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icono-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <button id="conexion" class="estado" aria-live="polite"><i></i><span>Desconectado</span></button>
+  <button id="copias">Copias</button>
+  <button id="ajustes">Ajustes</button>
+</header>
+
+<main>
+  <section id="metronomo" aria-label="Metrónomo">
+    <div id="tempo" role="status" aria-label="Tempo"><b>120</b><small>pulsos por minuto</small></div>
+    <div id="pulsos" aria-hidden="true"></div>
+    <input id="barra" type="range" min="30" max="300" value="120" aria-label="Tempo">
+    <div class="fila">
+      <button id="toque">Marcar con toques</button>
+      <div class="grupo" role="group" aria-label="Pulsos por compás">
+        <button id="compas-menos" aria-label="Un pulso menos por compás">−</button>
+        <output id="compas">4</output>
+        <button id="compas-mas" aria-label="Un pulso más por compás">+</button>
+      </div>
+    </div>
+    <div class="fila">
+      <button id="mudo" aria-pressed="false">Clic: sí</button>
+      <input id="volumen" type="range" min="0" max="100" value="80" aria-label="Volumen del clic">
+    </div>
+  </section>
+
+  <section id="escenas" aria-label="Escenas">
+    <div class="fila">
+      <button id="guardar" class="fuerte">Guardar lo que suena</button>
+      <button id="entrada" aria-pressed="false">Entra: próximo compás</button>
+    </div>
+    <div id="grilla"></div>
+    <p id="vacio">Todavía no hay escenas. Armá un loop en el sinte y tocá <b>Guardar lo que suena</b>.</p>
+  </section>
+</main>
+
+<nav aria-label="Tempo y marcha">
+  <button data-paso="-5">−5</button>
+  <button data-paso="-1">−1</button>
+  <button id="play" class="play">Play</button>
+  <button data-paso="1">+1</button>
+  <button data-paso="5">+5</button>
+</nav>
+
+<div id="aviso" role="status" hidden><span></span><button hidden></button></div>
+<dialog id="ventana"></dialog>
+<input id="archivo" type="file" accept=".json,application/json" hidden>
+
+<script src="js/duo.js"></script>
+<script src="js/conexion.js"></script>
+<script src="js/reloj.js"></script>
+<script src="js/almacen.js"></script>
+<script src="js/simulador.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
